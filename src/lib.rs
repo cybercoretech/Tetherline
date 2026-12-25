@@ -14,6 +14,10 @@
 //! Milestone 1 stores whole-document snapshots per op; deltas, compaction and
 //! the server come later.
 
+// age 0.13 deprecates X25519 keys in favour of post-quantum ones. Devices use
+// X25519 keys, so they stay until the key format is changed on purpose.
+#![allow(deprecated)]
+
 use age::x25519;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};

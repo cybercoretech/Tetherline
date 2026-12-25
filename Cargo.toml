@@ -2,7 +2,7 @@
 name = "tetherline"
 version = "0.1.0"
 edition = "2021"
-rust-version = "1.80"
+rust-version = "1.88"
 description = "End-to-end encrypted, conflict-aware sync for your own devices; the server only ever stores ciphertext"
 license = "MIT"
 repository = "https://github.com/cybercoretech/tetherline"
@@ -10,7 +10,7 @@ keywords = ["sync", "encryption", "age", "local-first", "crdt"]
 categories = ["cryptography", "data-structures"]
 
 [dependencies]
-age = "0.12.1"
+age = "0.13"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.10"
